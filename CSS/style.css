@@ -1,0 +1,197 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #333;
+}
+
+#navbar {
+    background-color: #333;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li {
+    margin-left: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+}
+
+.menu a:hover {
+    background-color: #555;
+    color: yellow;
+}
+
+#hero {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+#hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.button {
+    background-color: white;
+    color: #4CAF50;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.button:hover {
+    background-color: #333;
+    color: white;
+}
+
+#about {
+    padding: 40px 20px;
+    background-color: #f4f4f4;
+}
+
+#about h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+#about h3 {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: flex;
+    max-width: 800px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+
+.text {
+    flex: 1;
+}
+
+.text p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.cards {
+    display: flex;
+    max-width: 800px;
+    margin: 0 auto;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    width: 200px;
+    border: 2px solid #ddd;
+}
+
+.card:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.card h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#contact {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+#contact h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.info {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.info:hover {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+#contact .button {
+    margin-top: 20px;
+}
+
+#contact .button:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    #navbar {
+        flex-direction: column;
+    }
+    
+    .menu {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+    
+    .menu li {
+        margin: 5px 0;
+        margin-left: 0;
+    }
+    
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    #hero h1 {
+        font-size: 28px;
+    }
+}
